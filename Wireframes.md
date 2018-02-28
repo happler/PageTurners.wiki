@@ -1,6 +1,6 @@
 Wireframes
 ![Auth](PageTurners/assets_for_proposal/IMG_20180227_231717.jpg)
 
-![BookShelf](PageTurners/assets_for_proposal/IMG_20180227_233403.jpg)
+![BookShelf](https://raw.githubusercontent.com/happler/PageTurners/master/assets_for_proposal/IMG_20180227_233403.jpg)
 
 ![Book Page](PageTurners/assets_for_proposal/IMG_20180227_234354.jpg)
