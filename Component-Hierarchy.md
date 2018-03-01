@@ -1,20 +1,22 @@
 Components
 
 # Navbar
-### Nav-left
+1. Nav-left
 * homepage_link
 * bookshelf_link
-###Nav-Right
-*Profile_hovers
+2. Nav-Right
+* Profile_hovers
 
 
 # Bookshelf-container
-###bookshelf-Presentational
-  *books
+1. bookshelf-Presentational
+  * book-container*
+   1.Book-presentationaa
 
 
-#Book-container --Will be the same container from bookshelf, passed to a different presentational
-###Book-presentational
+# Book-container* 
+1. Book-presentational
+*need the same info, but different presentation, can these be combined?
 
-#Reviews-container
-###Reviews-presentational
+# Reviews-container
+1. Reviews-presentational
