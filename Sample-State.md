@@ -53,7 +53,9 @@
         id: 5,
         owner_id: 156,
         title: 'related to work',
-        all_books: [array_of_books]
+        reading: [array_of_books]
+        read: [array_of_books]
+        will_read: [array_of_books]
       }
     }
     Reviews:{
