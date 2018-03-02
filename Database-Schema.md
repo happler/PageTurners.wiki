@@ -17,7 +17,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
-| `owner_id`          | integer   | not null, indexed, foreign key |
+| `owner_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -27,7 +27,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `bookshelf_id`         | integer   | not null, indexed, foreign key |
+| `bookshelf_id`    | integer   | not null, indexed, foreign key |
 | `book_id`         | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -55,3 +55,15 @@
 | `rating`          | integer   | not null,                      |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
+## `readings`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `book_id`         | integer   | not null, indexed, foreign key |
+| `read_status`     | string    | not null                       |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ a user_id and book_id combination will be unique...maybe
