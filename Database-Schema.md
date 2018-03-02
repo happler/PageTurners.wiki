@@ -56,6 +56,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
+<!---
 ## `readings`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -67,3 +68,5 @@
 | `updated_at`      | datetime  | not null                       |
 
 + a user_id and book_id combination will be unique...maybe
+trying to decide if reading stat should be tags, or all separate shelves
+--->
