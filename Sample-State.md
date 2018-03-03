@@ -45,13 +45,13 @@
         id: 3,
         owner_id: 156,
         title: 'vacation books',
-        all_books: [array_of_books]
+        all_books: [array_of_book_ids]
       }
       5: {
         id: 5,
         owner_id: 156,
         title: 'related to work',
-        all_books: [array_of_books]
+        all_books: [array_of_book_ids]
       }
     }
     Reviews:{
