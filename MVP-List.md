@@ -7,4 +7,4 @@ The MVP lists
 5. Bookshelves
 6. Reviews
 7. Read Status (will read, have read, want to read)
-Stretch (Tags, Search)
+8. Stretch (Tags, Search)
