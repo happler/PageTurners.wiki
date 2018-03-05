@@ -9,16 +9,22 @@ Components
 
 
 # Bookshelf-container
-1. bookshelf-Presentational
+* bookshelf-Presentational
   * book-container
-   1.Book-presentational
+   * Book-presentational
+* Bookshelf Sidebar
+  * read/reading/will_read-presentational
+  * Custom_shelf-presentational
 
 
 # Book-container 
-1. Book-presentational
+* Book-presentational
+  * Left_side-presentational
+  * Right_side-presentational
+    * Title-presentational
 
 # Reviews-container
-1. Reviews-presentational
+* Reviews-presentational
 
 # Reviews_form-container
-1. Reviews_form-presentational
+* Reviews_form-presentational
