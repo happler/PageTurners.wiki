@@ -1,5 +1,7 @@
 Welcome to the PageTurners Wiki!
 
+[Link to live version on Heroku](https://pageturners.herokuapp.com/)
+
 [Component Hierarchy](Component-Hierarchy)
 
 [Database Schema](Database-Schema)
